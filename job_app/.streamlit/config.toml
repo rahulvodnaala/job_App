@@ -1,0 +1,18 @@
+# .streamlit/config.toml
+# Controls the visual theme of the entire app.
+# No CDN needed — this is read locally by Streamlit at startup.
+
+[theme]
+base                = "light"
+primaryColor        = "#2563EB"       # Blue — buttons, links, highlights
+backgroundColor     = "#F8FAFC"       # Very light grey page background
+secondaryBackgroundColor = "#FFFFFF"  # White cards / sidebar
+textColor           = "#1E293B"       # Dark slate text
+font                = "sans serif"
+
+[server]
+headless            = true
+port                = 8501
+
+[browser]
+gatherUsageStats    = false           # 100% offline — no telemetry
